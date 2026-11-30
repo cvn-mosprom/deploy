@@ -4,4 +4,4 @@ ansible-core==2.20.10
 ruff==0.15.8
 bandit==1.9.4
 pip-audit==2.10.0
-httpx==0.28.1
+httpx==0.29.0
